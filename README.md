@@ -5,7 +5,16 @@ NeuroAegis is an AI-assisted healthcare support system designed to help monitor 
 > **Note:** NeuroAegis is an academic/project prototype intended for symptom monitoring and research purposes. It is not a medical diagnostic system and does not replace professional medical advice.
 
 ---
+## Team and My Contribution
 
+NeuroAegis is a team project by **Ananya Kumari** and **Anushka Bhattacharya**.
+
+**My contribution (Ananya Kumari):** voice analysis and machine learning.
+
+- Built the audio feature extraction pipeline for voice fatigue analysis (jitter, shimmer, energy ratio, MFCC)
+- Trained and tested the machine learning models that classify vocal fatigue as Normal, Borderline or Weak
+- Used Python, NumPy, Pandas and scikit-learn
+---
 ## Problem Statement
 
 Myasthenia Gravis is a neuromuscular disorder in which symptoms such as muscle fatigue, speech difficulties, and eyelid drooping can fluctuate over time.
